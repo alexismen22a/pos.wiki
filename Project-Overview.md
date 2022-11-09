@@ -14,6 +14,7 @@ An open source Point-Of-Sale system with a friendly UI that works with cheaply a
     - Changes to product database
 - Print receipts automatically
 - Print Barcode stickers
+- Friendly intuitive UI
 - Generate reports
     - Daily, Weekly, Monthly etc.
     - Generate on demand

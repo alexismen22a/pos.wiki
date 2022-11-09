@@ -4,7 +4,6 @@ Current Candidate for cash register initial support.
 
 
 Brand | Volcora
--- | --
 Lock Type | Electronic, Key
 Color | Black
 Material | Metal, Polycarbonate

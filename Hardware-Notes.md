@@ -1,5 +1,17 @@
 # Hardware Notes
 ## Cash Register
+Current Candidate for cash register initial support. 
+
+
+Brand | Volcora
+-- | --
+Lock Type | Electronic, Key
+Color | Black
+Material | Metal, Polycarbonate
+Product Dimensions | 4"D x 16"W x 16"H
+Chamber Width | 16 Inches
+
+
 
 ## Barcode Scanner
 

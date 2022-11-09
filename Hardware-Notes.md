@@ -1,8 +1,8 @@
 # Hardware Notes
 ## Cash Register
 Current Candidate for cash register initial support. 
-
-
+Specifications | _
+-- | --
 Brand | Volcora
 Lock Type | Electronic, Key
 Color | Black

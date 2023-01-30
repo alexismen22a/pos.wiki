@@ -7,10 +7,6 @@ Necessary to keep track of what the Employees are doing with the money.
 Sketch: https://jamboard.google.com/d/1SnV6uO6KD817fnw78lI7z_aHocHbog7woewC7rfCKy4/edit?usp=sharing
 
 1. Open and close cash register Functionality ( NOT implemented )
-    1. Login
-    2. Add/Subtract Money buttons
-    3. Enter amount
-    4. Text entry box to 
 2. Operations of Cash Register ~~(ADD SUBTRACT MONEY ETC)~~
     1. Add/subtract cash to the register amount
 3. User Identification and tracking of what each user does.

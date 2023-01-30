@@ -1,5 +1,7 @@
 This prototype v 0.0.1 is to have an SOS urgent cash management system.
+
 Necessary to keep track of what the Employees are doing with the money.
+
 ---SCP - 999
 
 1. Open and close cash register Functionality ( NOT implemented )

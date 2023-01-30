@@ -5,13 +5,18 @@ Necessary to keep track of what the Employees are doing with the money.
 ---SCP - 999
 
 1. Open and close cash register Functionality ( NOT implemented )
-2. Operations of Cash Register (ADD SUBTRACT MONEY ETC)
----SIDENOTE TEXT ENTRY WHAT ITEM IS ADDED OR SUBTRACTED 
-3. User Identification and tracking of what each user does. 
+    1. Login
+    2. Add/Subtract Money buttons
+    3. Enter amount
+    4. Text entry box to 
+2. Operations of Cash Register ~~(ADD SUBTRACT MONEY ETC)~~
+    1. Add/subtract cash to the register amount
+3. User Identification and tracking of what each user does.
+    1. CSV file database with user login information
+    2. CSV file for logging user activity
 4. Set the amount of money in the open register and when closing the register (Only Admin).
---SIDENOTE regular user can not do any cash register operation until a Admin sets the initial amount of money in the opening of the register 
+    1. SIDENOTE regular user can not do any cash register operation until a Admin sets the initial amount of money in the opening of the register 
 5. Create  A text file with the utilities of the day of that register's opening and closing time with a timeframe color-coded text file. 
---Sidenote Each person if used the register will have in the file they name recorded
-6.
+    1. Sidenote Each person if used the register will have in the file they name recorded
 7. Divide by users what each user did if adding or removing money with time stamps.
 8. Add or Remove username. 

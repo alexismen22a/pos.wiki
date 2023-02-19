@@ -18,4 +18,4 @@ Sketch: https://jamboard.google.com/d/1SnV6uO6KD817fnw78lI7z_aHocHbog7woewC7rfCK
     1. Sidenote Each person if used the register will have in the file they name recorded
 7. Divide by users what each user did if adding or removing money with time stamps.
 8. Add or Remove username. 
-9. OS target will be Windows.
+9. This is not Designed to be a stand-alone kiosk; it Is designed as a Desktop app that anyone can install and, with the required hardware, can have a functional cash register.
